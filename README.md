@@ -9,10 +9,6 @@
 
 <h3 align="center" style="color: #1DA1F2;">🚀 Transforming Code into <span style="color: #FF69B4; font-weight: bold;">User Delight</span>: The Art of <span style="color: #4CAF50;"> Full Stack Web Developer </span> 💻✨</h3>
 
-<p align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=avartii&label=Profile%20views&color=0e75b6&style=flat" alt="avartii" /> 
-</p>
-
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
     <img src="https://github-profile-trophy.vercel.app/?username=avartii&margin-w=15&theme=onestar" alt="avartii" />
